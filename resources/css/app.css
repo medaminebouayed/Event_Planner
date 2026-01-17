@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #7848F4;
+    --color-primary-dark: #6438D9;
+    --color-secondary: #1D1D1D;
+    --color-dark-blue: #10107B;
+    --color-light-gray: #F8F7FA;
+    --color-gray-dark: #4D4D4D;
+    --font-inter: "Inter", sans-serif;
+}
+
+@layer base {
+    body {
+        @apply bg-[#F8F7FA] font-inter text-secondary antialiased;
+    }
+}
+
+@tailwind components;
+@tailwind utilities;
